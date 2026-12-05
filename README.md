@@ -39,7 +39,7 @@ paired areas: 11
 GPU ms/frame: A median 10.05 ms, B 10.25 ms | mean difference per area -0.3% (95% interval -2.0% to +1.5%), median -0.8% | lower in 6 of 11 areas | p(permutation) 0.7492
 ```
 
-Where this was verified (measured): 40 tests, all passing, on Windows 11 with Python 3.11.3, on 2026-12-05, run by the AI agent that prepared this copy. One of the tests calls the same entry point as the first command and compares its output with `examples/expected_compare.txt`. Nothing here has run on Linux or in CI yet, which is why this page carries no badge.
+Where this was verified (measured): 40 tests, all passing, on Windows 11 with Python 3.11.3, on 2026-12-05, run by the AI agent that prepared this copy. One of the tests calls the same entry point as the first command and compares its output with `examples/expected_compare.txt`. The same suite ran green in GitHub Actions on Windows and Ubuntu for the import commit ([tests workflow](https://github.com/BrunoMaia23/perf-lab/actions/workflows/tests.yml)).
 
 ## How a run works
 

@@ -39,7 +39,7 @@ paired areas: 11
 GPU ms/frame: A median 10.05 ms, B 10.25 ms | mean difference per area -0.3% (95% interval -2.0% to +1.5%), median -0.8% | lower in 6 of 11 areas | p(permutation) 0.7492
 ```
 
-Onde isso foi verificado (medido): 40 testes, todos passando, em Windows 11 com Python 3.11.3, em 05/12/2026, executados pelo agente de IA que preparou esta cópia. Um dos testes chama o mesmo ponto de entrada do primeiro comando e compara a saída com `examples/expected_compare.txt`. Nada daqui rodou ainda em Linux nem em CI, e por isso esta página não tem selo.
+Onde isso foi verificado (medido): 40 testes, todos passando, em Windows 11 com Python 3.11.3, em 05/12/2026, executados pelo agente de IA que preparou esta cópia. Um dos testes chama o mesmo ponto de entrada do primeiro comando e compara a saída com `examples/expected_compare.txt`. A mesma suíte passou no GitHub Actions, em Windows e Ubuntu, no commit de importação ([workflow de testes](https://github.com/BrunoMaia23/perf-lab/actions/workflows/tests.yml)).
 
 ## Como uma rodada funciona
 
