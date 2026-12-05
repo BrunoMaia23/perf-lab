@@ -1,0 +1,461 @@
+SYNTHETIC DEMO DATA written by tools/make_sample_logs.py (seed 20261205); not a recording of any real session
+[hos host] hookshot v0.0.0-synthetic (demo data, no real build)
+vk: 300 presents, 60.0 fps; a frame: 18.0 draws (synthetic), 12000 pipelines (480000 ms)
+vk: GPU time 0.9 ms a frame
+a frame's replay time (ms): submit 0.6
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 300 presents, 60.0 fps; a frame: 18.0 draws (synthetic), 12000 pipelines (480000 ms)
+vk: GPU time 0.9 ms a frame
+a frame's replay time (ms): submit 0.6
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 300 presents, 60.0 fps; a frame: 18.0 draws (synthetic), 12000 pipelines (480000 ms)
+vk: GPU time 0.9 ms a frame
+a frame's replay time (ms): submit 0.6
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12000 pipelines (480000 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 221 presents, 44.2 fps; a frame: 605.8 draws (synthetic), 12012 pipelines (480480 ms)
+vk: GPU time 7.9 ms a frame
+a frame's replay time (ms): submit 10.3
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 221 frames presented (44.2 fps over the last 5.0 s)
+frame interpolation: 442 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 44, 9-12 97, 12-17 191, 17-25 88, over 25 0
+vk: 216 presents, 43.2 fps; a frame: 603.3 draws (synthetic), 12012 pipelines (480480 ms)
+vk: GPU time 8.0 ms a frame
+a frame's replay time (ms): submit 10.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 216 frames presented (43.2 fps over the last 5.0 s)
+frame interpolation: 432 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 21, 7-9 43, 9-12 95, 12-17 187, 17-25 86, over 25 0
+vk: 222 presents, 44.3 fps; a frame: 640.4 draws (synthetic), 12012 pipelines (480480 ms)
+vk: GPU time 8.0 ms a frame
+a frame's replay time (ms): submit 10.2
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 222 frames presented (44.3 fps over the last 5.0 s)
+frame interpolation: 443 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 44, 9-12 97, 12-17 192, 17-25 88, over 25 0
+vk: VRAM: 3000 MB used of 4096 MB allowed; textures 1200 MB (budget 1500 MB)
+vk: memory: working set 6000 MB (peak 6050), private 9000 MB
+vk: 217 presents, 43.3 fps; a frame: 629.4 draws (synthetic), 12012 pipelines (480480 ms)
+vk: GPU time 7.9 ms a frame
+a frame's replay time (ms): submit 10.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 217 frames presented (43.3 fps over the last 5.0 s)
+frame interpolation: 433 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 21, 7-9 43, 9-12 95, 12-17 188, 17-25 86, over 25 0
+vk: 218 presents, 43.7 fps; a frame: 598.9 draws (synthetic), 12012 pipelines (480480 ms)
+vk: GPU time 7.9 ms a frame
+a frame's replay time (ms): submit 10.5
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 218 frames presented (43.7 fps over the last 5.0 s)
+frame interpolation: 437 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 21, 7-9 43, 9-12 96, 12-17 190, 17-25 87, over 25 0
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12012 pipelines (480480 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 162 presents, 32.4 fps; a frame: 1159.6 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 12.1 ms a frame
+a frame's replay time (ms): submit 16.2
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 162 frames presented (32.4 fps over the last 5.0 s)
+frame interpolation: 324 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 32, 9-12 71, 12-17 141, 17-25 64, over 25 0
+vk: 165 presents, 33.1 fps; a frame: 1202.7 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 12.7 ms a frame
+a frame's replay time (ms): submit 15.3
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 165 frames presented (33.1 fps over the last 5.0 s)
+frame interpolation: 331 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 33, 9-12 72, 12-17 144, 17-25 66, over 25 0
+vk: 163 presents, 32.6 fps; a frame: 1165.5 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 12.3 ms a frame
+a frame's replay time (ms): submit 15.9
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 163 frames presented (32.6 fps over the last 5.0 s)
+frame interpolation: 326 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 32, 9-12 71, 12-17 142, 17-25 65, over 25 0
+vk: VRAM: 3020 MB used of 4096 MB allowed; textures 1210 MB (budget 1500 MB)
+vk: memory: working set 6015 MB (peak 6065), private 9020 MB
+vk: 165 presents, 32.9 fps; a frame: 1207.4 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 12.3 ms a frame
+a frame's replay time (ms): submit 15.6
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 165 frames presented (32.9 fps over the last 5.0 s)
+frame interpolation: 329 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 32, 9-12 72, 12-17 144, 17-25 65, over 25 0
+vk: 163 presents, 32.5 fps; a frame: 1171.6 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 12.4 ms a frame
+a frame's replay time (ms): submit 15.9
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 163 frames presented (32.5 fps over the last 5.0 s)
+frame interpolation: 325 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 32, 9-12 71, 12-17 141, 17-25 65, over 25 0
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 177 presents, 35.4 fps; a frame: 910.6 draws (synthetic), 12033 pipelines (481320 ms)
+vk: GPU time 10.8 ms a frame
+a frame's replay time (ms): submit 14.3
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 177 frames presented (35.4 fps over the last 5.0 s)
+frame interpolation: 354 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 17, 7-9 35, 9-12 77, 12-17 155, 17-25 70, over 25 0
+vk: 180 presents, 35.9 fps; a frame: 929.7 draws (synthetic), 12033 pipelines (481320 ms)
+vk: GPU time 10.6 ms a frame
+a frame's replay time (ms): submit 14.0
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 180 frames presented (35.9 fps over the last 5.0 s)
+frame interpolation: 359 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 17, 7-9 35, 9-12 78, 12-17 158, 17-25 71, over 25 0
+vk: 177 presents, 35.4 fps; a frame: 983.1 draws (synthetic), 12033 pipelines (481320 ms)
+vk: GPU time 10.7 ms a frame
+a frame's replay time (ms): submit 14.4
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 177 frames presented (35.4 fps over the last 5.0 s)
+frame interpolation: 354 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 17, 7-9 35, 9-12 77, 12-17 155, 17-25 70, over 25 0
+vk: VRAM: 3040 MB used of 4096 MB allowed; textures 1220 MB (budget 1500 MB)
+vk: memory: working set 6030 MB (peak 6080), private 9040 MB
+vk: 180 presents, 36.1 fps; a frame: 930.4 draws (synthetic), 12033 pipelines (481320 ms)
+vk: GPU time 10.6 ms a frame
+a frame's replay time (ms): submit 13.9
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 180 frames presented (36.1 fps over the last 5.0 s)
+frame interpolation: 361 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 18, 7-9 36, 9-12 79, 12-17 156, 17-25 72, over 25 0
+vk: 180 presents, 36.0 fps; a frame: 902.0 draws (synthetic), 12033 pipelines (481320 ms)
+vk: GPU time 10.7 ms a frame
+a frame's replay time (ms): submit 13.9
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 180 frames presented (36.0 fps over the last 5.0 s)
+frame interpolation: 360 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 18, 7-9 36, 9-12 79, 12-17 155, 17-25 72, over 25 0
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12033 pipelines (481320 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 141 presents, 28.2 fps; a frame: 1422.6 draws (synthetic), 12044 pipelines (481760 ms)
+vk: GPU time 15.2 ms a frame
+a frame's replay time (ms): submit 19.1
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 141 frames presented (28.2 fps over the last 5.0 s)
+frame interpolation: 282 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 14, 7-9 28, 9-12 62, 12-17 122, 17-25 56, over 25 0
+vk: 142 presents, 28.4 fps; a frame: 1378.6 draws (synthetic), 12044 pipelines (481760 ms)
+vk: GPU time 15.4 ms a frame
+a frame's replay time (ms): submit 18.7
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 142 frames presented (28.4 fps over the last 5.0 s)
+frame interpolation: 284 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 14, 7-9 28, 9-12 62, 12-17 124, 17-25 56, over 25 0
+vk: 80 presents, 16.0 fps; a frame: 1400.8 draws (synthetic), 12044 pipelines (481760 ms)
+vk: GPU time 14.8 ms a frame
+a frame's replay time (ms): submit 18.2
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 80 frames presented (16.0 fps over the last 5.0 s)
+frame interpolation: 159 frames shown on time, 1 late; shown apart: <2 ms 0, 2-7 8, 7-9 16, 9-12 35, 12-17 66, 17-25 32, over 25 3
+vk: VRAM: 3060 MB used of 4096 MB allowed; textures 1230 MB (budget 1500 MB)
+vk: memory: working set 6045 MB (peak 6095), private 9060 MB
+vk: 144 presents, 28.8 fps; a frame: 1451.7 draws (synthetic), 12044 pipelines (481760 ms)
+vk: GPU time 15.1 ms a frame
+a frame's replay time (ms): submit 18.4
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 144 frames presented (28.8 fps over the last 5.0 s)
+frame interpolation: 288 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 14, 7-9 28, 9-12 63, 12-17 126, 17-25 57, over 25 0
+vk: 147 presents, 29.4 fps; a frame: 1379.7 draws (synthetic), 12044 pipelines (481760 ms)
+vk: GPU time 14.9 ms a frame
+a frame's replay time (ms): submit 17.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 147 frames presented (29.4 fps over the last 5.0 s)
+frame interpolation: 294 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 14, 7-9 29, 9-12 64, 12-17 129, 17-25 58, over 25 0
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12044 pipelines (481760 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 149 presents, 29.7 fps; a frame: 1332.4 draws (synthetic), 12047 pipelines (481880 ms)
+vk: GPU time 13.7 ms a frame
+a frame's replay time (ms): submit 18.1
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 149 frames presented (29.7 fps over the last 5.0 s)
+frame interpolation: 297 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 14, 7-9 29, 9-12 65, 12-17 130, 17-25 59, over 25 0
+vk: 151 presents, 30.3 fps; a frame: 1282.5 draws (synthetic), 12047 pipelines (481880 ms)
+vk: GPU time 13.4 ms a frame
+a frame's replay time (ms): submit 17.7
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 151 frames presented (30.3 fps over the last 5.0 s)
+frame interpolation: 303 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 15, 7-9 30, 9-12 66, 12-17 132, 17-25 60, over 25 0
+vk: 148 presents, 29.6 fps; a frame: 1311.5 draws (synthetic), 12047 pipelines (481880 ms)
+vk: GPU time 13.5 ms a frame
+a frame's replay time (ms): submit 18.3
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 148 frames presented (29.6 fps over the last 5.0 s)
+frame interpolation: 296 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 14, 7-9 29, 9-12 65, 12-17 129, 17-25 59, over 25 0
+vk: VRAM: 3080 MB used of 4096 MB allowed; textures 1240 MB (budget 1500 MB)
+vk: memory: working set 6060 MB (peak 6110), private 9080 MB
+vk: 148 presents, 29.7 fps; a frame: 1305.4 draws (synthetic), 12047 pipelines (481880 ms)
+vk: GPU time 13.6 ms a frame
+a frame's replay time (ms): submit 18.2
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 148 frames presented (29.7 fps over the last 5.0 s)
+frame interpolation: 297 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 14, 7-9 29, 9-12 65, 12-17 130, 17-25 59, over 25 0
+vk: 150 presents, 30.0 fps; a frame: 1295.6 draws (synthetic), 12047 pipelines (481880 ms)
+vk: GPU time 13.1 ms a frame
+a frame's replay time (ms): submit 18.1
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 150 frames presented (30.0 fps over the last 5.0 s)
+frame interpolation: 300 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 15, 7-9 30, 9-12 66, 12-17 129, 17-25 60, over 25 0
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12047 pipelines (481880 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 195 presents, 39.1 fps; a frame: 753.3 draws (synthetic), 12057 pipelines (482280 ms)
+vk: GPU time 10.2 ms a frame
+a frame's replay time (ms): submit 12.0
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 195 frames presented (39.1 fps over the last 5.0 s)
+frame interpolation: 391 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 19, 7-9 39, 9-12 86, 12-17 169, 17-25 78, over 25 0
+vk: 196 presents, 39.1 fps; a frame: 771.0 draws (synthetic), 12057 pipelines (482280 ms)
+vk: GPU time 10.2 ms a frame
+a frame's replay time (ms): submit 11.9
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 196 frames presented (39.1 fps over the last 5.0 s)
+frame interpolation: 391 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 19, 7-9 39, 9-12 86, 12-17 169, 17-25 78, over 25 0
+vk: 196 presents, 39.2 fps; a frame: 753.7 draws (synthetic), 12057 pipelines (482280 ms)
+vk: GPU time 10.0 ms a frame
+a frame's replay time (ms): submit 12.1
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 196 frames presented (39.2 fps over the last 5.0 s)
+frame interpolation: 392 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 19, 7-9 39, 9-12 86, 12-17 170, 17-25 78, over 25 0
+vk: VRAM: 3100 MB used of 4096 MB allowed; textures 1250 MB (budget 1500 MB)
+vk: memory: working set 6075 MB (peak 6125), private 9100 MB
+vk: 198 presents, 39.6 fps; a frame: 770.6 draws (synthetic), 12057 pipelines (482280 ms)
+vk: GPU time 10.1 ms a frame
+a frame's replay time (ms): submit 11.7
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 198 frames presented (39.6 fps over the last 5.0 s)
+frame interpolation: 396 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 19, 7-9 39, 9-12 87, 12-17 172, 17-25 79, over 25 0
+vk: 197 presents, 39.4 fps; a frame: 799.3 draws (synthetic), 12057 pipelines (482280 ms)
+vk: GPU time 10.0 ms a frame
+a frame's replay time (ms): submit 11.9
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 197 frames presented (39.4 fps over the last 5.0 s)
+frame interpolation: 394 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 19, 7-9 39, 9-12 86, 12-17 172, 17-25 78, over 25 0
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12057 pipelines (482280 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 179 presents, 35.8 fps; a frame: 845.9 draws (synthetic), 12067 pipelines (482680 ms)
+vk: GPU time 11.2 ms a frame
+a frame's replay time (ms): submit 13.7
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 179 frames presented (35.8 fps over the last 5.0 s)
+frame interpolation: 358 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 17, 7-9 35, 9-12 78, 12-17 157, 17-25 71, over 25 0
+vk: 181 presents, 36.2 fps; a frame: 889.0 draws (synthetic), 12067 pipelines (482680 ms)
+vk: GPU time 11.2 ms a frame
+a frame's replay time (ms): submit 13.5
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 181 frames presented (36.2 fps over the last 5.0 s)
+frame interpolation: 362 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 18, 7-9 36, 9-12 79, 12-17 157, 17-25 72, over 25 0
+vk: 183 presents, 36.6 fps; a frame: 867.2 draws (synthetic), 12067 pipelines (482680 ms)
+vk: GPU time 11.0 ms a frame
+a frame's replay time (ms): submit 13.3
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 183 frames presented (36.6 fps over the last 5.0 s)
+frame interpolation: 366 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 18, 7-9 36, 9-12 80, 12-17 159, 17-25 73, over 25 0
+vk: VRAM: 3120 MB used of 4096 MB allowed; textures 1260 MB (budget 1500 MB)
+vk: memory: working set 6090 MB (peak 6140), private 9120 MB
+vk: 181 presents, 36.1 fps; a frame: 914.2 draws (synthetic), 12067 pipelines (482680 ms)
+vk: GPU time 11.3 ms a frame
+a frame's replay time (ms): submit 13.5
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 181 frames presented (36.1 fps over the last 5.0 s)
+frame interpolation: 361 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 18, 7-9 36, 9-12 79, 12-17 156, 17-25 72, over 25 0
+vk: 180 presents, 36.1 fps; a frame: 844.4 draws (synthetic), 12067 pipelines (482680 ms)
+vk: GPU time 10.9 ms a frame
+a frame's replay time (ms): submit 13.7
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 180 frames presented (36.1 fps over the last 5.0 s)
+frame interpolation: 361 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 18, 7-9 36, 9-12 79, 12-17 156, 17-25 72, over 25 0
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12067 pipelines (482680 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 165 presents, 33.1 fps; a frame: 1023.0 draws (synthetic), 12072 pipelines (482880 ms)
+vk: GPU time 12.4 ms a frame
+a frame's replay time (ms): submit 15.4
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 165 frames presented (33.1 fps over the last 5.0 s)
+frame interpolation: 331 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 33, 9-12 72, 12-17 144, 17-25 66, over 25 0
+vk: 162 presents, 32.4 fps; a frame: 1027.8 draws (synthetic), 12072 pipelines (482880 ms)
+vk: GPU time 12.2 ms a frame
+a frame's replay time (ms): submit 16.1
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 162 frames presented (32.4 fps over the last 5.0 s)
+frame interpolation: 324 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 32, 9-12 71, 12-17 141, 17-25 64, over 25 0
+vk: 166 presents, 33.2 fps; a frame: 1066.0 draws (synthetic), 12072 pipelines (482880 ms)
+vk: GPU time 12.0 ms a frame
+a frame's replay time (ms): submit 15.5
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 166 frames presented (33.2 fps over the last 5.0 s)
+frame interpolation: 332 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 33, 9-12 73, 12-17 144, 17-25 66, over 25 0
+vk: VRAM: 3140 MB used of 4096 MB allowed; textures 1270 MB (budget 1500 MB)
+vk: memory: working set 6105 MB (peak 6155), private 9140 MB
+vk: 164 presents, 32.7 fps; a frame: 991.6 draws (synthetic), 12072 pipelines (482880 ms)
+vk: GPU time 12.0 ms a frame
+a frame's replay time (ms): submit 16.0
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 164 frames presented (32.7 fps over the last 5.0 s)
+frame interpolation: 327 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 32, 9-12 71, 12-17 143, 17-25 65, over 25 0
+vk: 165 presents, 33.0 fps; a frame: 1058.2 draws (synthetic), 12072 pipelines (482880 ms)
+vk: GPU time 12.0 ms a frame
+a frame's replay time (ms): submit 15.7
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 165 frames presented (33.0 fps over the last 5.0 s)
+frame interpolation: 329 frames shown on time, 1 late; shown apart: <2 ms 0, 2-7 16, 7-9 33, 9-12 72, 12-17 142, 17-25 66, over 25 1
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12072 pipelines (482880 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 224 presents, 44.8 fps; a frame: 421.2 draws (synthetic), 12075 pipelines (483000 ms)
+vk: GPU time 8.1 ms a frame
+a frame's replay time (ms): submit 9.8
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 224 frames presented (44.8 fps over the last 5.0 s)
+frame interpolation: 448 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 44, 9-12 98, 12-17 195, 17-25 89, over 25 0
+vk: 224 presents, 44.9 fps; a frame: 427.6 draws (synthetic), 12075 pipelines (483000 ms)
+vk: GPU time 7.9 ms a frame
+a frame's replay time (ms): submit 10.0
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 224 frames presented (44.9 fps over the last 5.0 s)
+frame interpolation: 449 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 44, 9-12 98, 12-17 196, 17-25 89, over 25 0
+vk: 226 presents, 45.2 fps; a frame: 435.9 draws (synthetic), 12075 pipelines (483000 ms)
+vk: GPU time 7.9 ms a frame
+a frame's replay time (ms): submit 9.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 226 frames presented (45.2 fps over the last 5.0 s)
+frame interpolation: 452 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 45, 9-12 99, 12-17 196, 17-25 90, over 25 0
+vk: VRAM: 3160 MB used of 4096 MB allowed; textures 1280 MB (budget 1500 MB)
+vk: memory: working set 6120 MB (peak 6170), private 9160 MB
+vk: 227 presents, 45.5 fps; a frame: 439.6 draws (synthetic), 12075 pipelines (483000 ms)
+vk: GPU time 7.8 ms a frame
+a frame's replay time (ms): submit 9.7
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 227 frames presented (45.5 fps over the last 5.0 s)
+frame interpolation: 455 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 45, 9-12 100, 12-17 197, 17-25 91, over 25 0
+vk: 225 presents, 45.0 fps; a frame: 427.8 draws (synthetic), 12075 pipelines (483000 ms)
+vk: GPU time 8.2 ms a frame
+a frame's replay time (ms): submit 9.7
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 225 frames presented (45.0 fps over the last 5.0 s)
+frame interpolation: 449 frames shown on time, 1 late; shown apart: <2 ms 0, 2-7 22, 7-9 45, 9-12 99, 12-17 193, 17-25 90, over 25 1
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12075 pipelines (483000 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 221 presents, 44.3 fps; a frame: 439.4 draws (synthetic), 12079 pipelines (483160 ms)
+vk: GPU time 8.1 ms a frame
+a frame's replay time (ms): submit 10.2
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 221 frames presented (44.3 fps over the last 5.0 s)
+frame interpolation: 443 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 44, 9-12 97, 12-17 192, 17-25 88, over 25 0
+vk: 223 presents, 44.7 fps; a frame: 455.2 draws (synthetic), 12079 pipelines (483160 ms)
+vk: GPU time 8.1 ms a frame
+a frame's replay time (ms): submit 9.9
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 223 frames presented (44.7 fps over the last 5.0 s)
+frame interpolation: 447 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 44, 9-12 98, 12-17 194, 17-25 89, over 25 0
+vk: 226 presents, 45.1 fps; a frame: 446.4 draws (synthetic), 12079 pipelines (483160 ms)
+vk: GPU time 8.1 ms a frame
+a frame's replay time (ms): submit 9.7
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 226 frames presented (45.1 fps over the last 5.0 s)
+frame interpolation: 451 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 45, 9-12 99, 12-17 195, 17-25 90, over 25 0
+vk: VRAM: 3180 MB used of 4096 MB allowed; textures 1290 MB (budget 1500 MB)
+vk: memory: working set 6135 MB (peak 6185), private 9180 MB
+vk: 223 presents, 44.7 fps; a frame: 468.5 draws (synthetic), 12079 pipelines (483160 ms)
+vk: GPU time 7.9 ms a frame
+a frame's replay time (ms): submit 10.1
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 223 frames presented (44.7 fps over the last 5.0 s)
+frame interpolation: 447 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 44, 9-12 98, 12-17 194, 17-25 89, over 25 0
+vk: 221 presents, 44.1 fps; a frame: 435.0 draws (synthetic), 12079 pipelines (483160 ms)
+vk: GPU time 8.1 ms a frame
+a frame's replay time (ms): submit 10.2
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 221 frames presented (44.1 fps over the last 5.0 s)
+frame interpolation: 441 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 22, 7-9 44, 9-12 97, 12-17 190, 17-25 88, over 25 0
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12079 pipelines (483160 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 212 presents, 42.5 fps; a frame: 482.6 draws (synthetic), 12089 pipelines (483560 ms)
+vk: GPU time 8.9 ms a frame
+a frame's replay time (ms): submit 10.7
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 212 frames presented (42.5 fps over the last 5.0 s)
+frame interpolation: 424 frames shown on time, 1 late; shown apart: <2 ms 0, 2-7 21, 7-9 42, 9-12 93, 12-17 183, 17-25 85, over 25 1
+vk: 210 presents, 42.0 fps; a frame: 490.4 draws (synthetic), 12089 pipelines (483560 ms)
+vk: GPU time 8.5 ms a frame
+a frame's replay time (ms): submit 11.1
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 210 frames presented (42.0 fps over the last 5.0 s)
+frame interpolation: 420 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 21, 7-9 42, 9-12 92, 12-17 181, 17-25 84, over 25 0
+vk: 211 presents, 42.1 fps; a frame: 491.0 draws (synthetic), 12089 pipelines (483560 ms)
+vk: GPU time 8.6 ms a frame
+a frame's replay time (ms): submit 11.0
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 211 frames presented (42.1 fps over the last 5.0 s)
+frame interpolation: 421 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 21, 7-9 42, 9-12 92, 12-17 182, 17-25 84, over 25 0
+vk: VRAM: 3200 MB used of 4096 MB allowed; textures 1300 MB (budget 1500 MB)
+vk: memory: working set 6150 MB (peak 6200), private 9200 MB
+vk: 211 presents, 42.3 fps; a frame: 480.4 draws (synthetic), 12089 pipelines (483560 ms)
+vk: GPU time 8.6 ms a frame
+a frame's replay time (ms): submit 10.9
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 211 frames presented (42.3 fps over the last 5.0 s)
+frame interpolation: 423 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 21, 7-9 42, 9-12 93, 12-17 183, 17-25 84, over 25 0
+vk: 208 presents, 41.7 fps; a frame: 471.6 draws (synthetic), 12089 pipelines (483560 ms)
+vk: GPU time 8.6 ms a frame
+a frame's replay time (ms): submit 11.3
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 208 frames presented (41.7 fps over the last 5.0 s)
+frame interpolation: 417 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 20, 7-9 41, 9-12 91, 12-17 182, 17-25 83, over 25 0
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12089 pipelines (483560 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 201 presents, 40.1 fps; a frame: 511.7 draws (synthetic), 12099 pipelines (483960 ms)
+vk: GPU time 9.6 ms a frame
+a frame's replay time (ms): submit 11.6
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 201 frames presented (40.1 fps over the last 5.0 s)
+frame interpolation: 401 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 20, 7-9 40, 9-12 88, 12-17 173, 17-25 80, over 25 0
+vk: 201 presents, 40.1 fps; a frame: 521.9 draws (synthetic), 12099 pipelines (483960 ms)
+vk: GPU time 9.0 ms a frame
+a frame's replay time (ms): submit 12.0
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 201 frames presented (40.1 fps over the last 5.0 s)
+frame interpolation: 401 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 20, 7-9 40, 9-12 88, 12-17 173, 17-25 80, over 25 0
+vk: 200 presents, 40.0 fps; a frame: 504.6 draws (synthetic), 12099 pipelines (483960 ms)
+vk: GPU time 9.0 ms a frame
+a frame's replay time (ms): submit 12.1
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 200 frames presented (40.0 fps over the last 5.0 s)
+frame interpolation: 400 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 20, 7-9 40, 9-12 88, 12-17 172, 17-25 80, over 25 0
+vk: VRAM: 3220 MB used of 4096 MB allowed; textures 1310 MB (budget 1500 MB)
+vk: memory: working set 6165 MB (peak 6215), private 9220 MB
+vk: 200 presents, 40.0 fps; a frame: 502.8 draws (synthetic), 12099 pipelines (483960 ms)
+vk: GPU time 9.1 ms a frame
+a frame's replay time (ms): submit 12.0
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 200 frames presented (40.0 fps over the last 5.0 s)
+frame interpolation: 399 frames shown on time, 1 late; shown apart: <2 ms 0, 2-7 20, 7-9 40, 9-12 88, 12-17 171, 17-25 80, over 25 1
+vk: 205 presents, 41.0 fps; a frame: 522.6 draws (synthetic), 12099 pipelines (483960 ms)
+vk: GPU time 9.3 ms a frame
+a frame's replay time (ms): submit 11.2
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 205 frames presented (41.0 fps over the last 5.0 s)
+frame interpolation: 410 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 20, 7-9 41, 9-12 90, 12-17 177, 17-25 82, over 25 0

@@ -1,0 +1,8 @@
+SYNTHETIC DEMO DATA: output of `python -m perflab.compare examples/soak_a examples/soak_b`
+paired areas: 11
+GPU ms/frame: A median 10.05 ms, B 10.25 ms | mean difference per area -0.3% (95% interval -2.0% to +1.5%), median -0.8% | lower in 6 of 11 areas | p(permutation) 0.7492
+   per area (A -> B): 00:7.9->8.3  01:12.3->12.2  02:10.6->10.2  03:15.0->15.0  04:13.4->14.1  05:10.1->10.2  06:11.1->10.6  08:7.9->7.7  09:8.1->8.0  10:8.6->8.4  11:9.1->9.1
+CPU replay ms/frame: A median 11.90 ms, B 12.55 ms | mean difference per area +1.2% (95% interval -0.2% to +2.8%), median +1.0% | lower in 4 of 11 areas | p(permutation) 0.1618
+fps (windows): A median 39.30 fps, B 38.05 fps | mean difference per area -0.4% (95% interval -1.4% to +0.5%), median +0.0% | lower in 5 of 11 areas | p(permutation) 0.4218
+whole log A: GPU median 9.10 ms (n=75), replay median 11.70 ms, fps median 40.1, p10 29.7, windows < 20 fps: 1 of 75
+whole log B: GPU median 9.00 ms (n=69), replay median 11.30 ms, fps median 41.1, p10 29.5, windows < 20 fps: 1 of 69

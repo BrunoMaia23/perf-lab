@@ -1,0 +1,7 @@
+SYNTHETIC DEMO DATA written by tools/make_sample_logs.py (seed 20261205); not a recording of any real session
+t+0015s warmup line 17
+t+0075s warmup end line 91
+t+0075s outdoor line 91
+t+0225s outdoor end line 276
+t+0225s indoor line 276
+t+0345s indoor end line 424

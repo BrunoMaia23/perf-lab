@@ -1,0 +1,28 @@
+# Local notes for the author, never published
+NOTES_LOCAL.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors
+.idea/
+.vscode/
+
+# What the Windows scripts write when they are used: run folders, samples, backups, guard marks.
+# None of it belongs in the repository (real logs carry machine paths and the times of personal sessions).
+bench/
+runs/
+saves_bak/
+benchuser*/
+TEST_INI_ACTIVE
+*.before_test
+*.stop
+*.png
+*.dmp
+*.bak*
+
+# The only data kept here is the synthetic set under examples/.
+!examples/**

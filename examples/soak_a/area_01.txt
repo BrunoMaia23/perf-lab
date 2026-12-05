@@ -1,0 +1,38 @@
+SYNTHETIC DEMO DATA written by tools/make_sample_logs.py (seed 20261205); not a recording of any real session
+vk: 300 presents, 60.0 fps; a frame: 16.0 draws (synthetic), 12012 pipelines (480480 ms)
+vk: GPU time 1.2 ms a frame
+a frame's replay time (ms): submit 0.8
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 300 frames presented (60.0 fps over the last 5.0 s)
+vk: 162 presents, 32.4 fps; a frame: 1159.6 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 12.1 ms a frame
+a frame's replay time (ms): submit 16.2
+a frame: 2.0 draws left out (not ready), 0.20 waits for shaders or pipelines (35.0 ms)
+vi: 162 frames presented (32.4 fps over the last 5.0 s)
+frame interpolation: 324 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 32, 9-12 71, 12-17 141, 17-25 64, over 25 0
+vk: 165 presents, 33.1 fps; a frame: 1202.7 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 12.7 ms a frame
+a frame's replay time (ms): submit 15.3
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 165 frames presented (33.1 fps over the last 5.0 s)
+frame interpolation: 331 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 33, 9-12 72, 12-17 144, 17-25 66, over 25 0
+vk: 163 presents, 32.6 fps; a frame: 1165.5 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 12.3 ms a frame
+a frame's replay time (ms): submit 15.9
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 163 frames presented (32.6 fps over the last 5.0 s)
+frame interpolation: 326 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 32, 9-12 71, 12-17 142, 17-25 65, over 25 0
+vk: VRAM: 3020 MB used of 4096 MB allowed; textures 1210 MB (budget 1500 MB)
+vk: memory: working set 6015 MB (peak 6065), private 9020 MB
+vk: 165 presents, 32.9 fps; a frame: 1207.4 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 12.3 ms a frame
+a frame's replay time (ms): submit 15.6
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 165 frames presented (32.9 fps over the last 5.0 s)
+frame interpolation: 329 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 32, 9-12 72, 12-17 144, 17-25 65, over 25 0
+vk: 163 presents, 32.5 fps; a frame: 1171.6 draws (synthetic), 12022 pipelines (480880 ms)
+vk: GPU time 12.4 ms a frame
+a frame's replay time (ms): submit 15.9
+a frame: 0.0 draws left out (not ready), 0.00 waits for shaders or pipelines (0.0 ms)
+vi: 163 frames presented (32.5 fps over the last 5.0 s)
+frame interpolation: 325 frames shown on time, 0 late; shown apart: <2 ms 0, 2-7 16, 7-9 32, 9-12 71, 12-17 141, 17-25 65, over 25 0
